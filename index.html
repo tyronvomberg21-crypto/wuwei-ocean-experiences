@@ -70,6 +70,7 @@
 </section>
 
 <section class="life">
+  <video class="life-bg" src="media/reel.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   <div class="wrap">
     <blockquote>You can't add more days to your life, but you can add more life to your days.</blockquote>
     <figure class="reel clip"><video data-auto src="media/reel.mp4" poster="images/reel-poster.webp" muted loop playsinline preload="none" aria-label="Moments from days out on Wu Wei: the marina, the bow, the open bay and Lion's Head"></video><button class="vbtn" type="button" aria-label="Pause video"></button></figure>
@@ -115,10 +116,11 @@
     </div>
     <p class="note">The sundowner is R7,000 for two hours and the Clifton trip is R25,000 for five. Each extra hour is R5,000. Breakfast cruises and full days are quoted for your group. Skipper, fuel, food and standard drinks included. Full payment confirms your date.</p>
     <div class="extra">
-      <img src="images/caviar-bubbly.webp" alt="Bubbly on ice with caviar and smoked salmon bites, served on board" width="800" height="994" loading="lazy">
+      <figure><img src="images/caviar-bubbly.webp" alt="Bubbly on ice with caviar and smoked salmon bites, served on board" width="800" height="994" loading="lazy"></figure>
       <div>
         <h3>Caviar and bubbly</h3>
         <p>Offered on every trip and served on board. Mention it when you enquire and it will be on ice when you step aboard.</p>
+        <a class="more" href="#book">Ask about it →</a>
       </div>
     </div>
   </div>
@@ -318,6 +320,11 @@
     if(b)b.addEventListener('click',toggle);
     sync();
   });
+  var reel=document.querySelector('.reel video'),bg=document.querySelector('.life-bg');
+  if(reel&&bg){var on=function(){return getComputedStyle(bg).display!=='none'};
+    reel.addEventListener('play',function(){if(on()){try{bg.currentTime=reel.currentTime}catch(e){}var p=bg.play();if(p&&p.catch)p.catch(function(){})}});
+    reel.addEventListener('pause',function(){bg.pause()});
+    reel.addEventListener('timeupdate',function(){if(on()&&!bg.paused&&Math.abs(bg.currentTime-reel.currentTime)>.35){try{bg.currentTime=reel.currentTime}catch(e){}}});}
   if(!still&&'IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
       if(e.isIntersecting){if(v.dataset.off!=='1'){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{v.pause()}
