@@ -21,12 +21,14 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/Manrope-400.woff2" crossorigin>
 <link rel="stylesheet" href="fonts/wuwei-fonts.css">
 <link rel="stylesheet" href="site.css">
+<link rel="preload" as="image" href="images/water-band-poster.webp" fetchpriority="high">
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
 
 
 <header class="hero">
-  <img src="images/table-bay-hero.webp" alt="Wu Wei in Table Bay with Table Mountain behind" fetchpriority="high">
+  <div class="band" aria-hidden="true"><video data-auto src="media/water-band.mp4" poster="images/water-band-poster.webp" muted loop playsinline preload="auto" tabindex="-1"></video></div>
   <nav>
     <div class="wrap">
       <a class="brand" href="#top"><img class="enso" src="images/enso.png" alt=""><span>Wu Wei<small>Ocean Experiences</small></span></a>
@@ -40,7 +42,7 @@
   </nav>
   <div class="wrap" id="top">
     <div class="lockup">
-      <img class="ring" src="images/ring-photo.png" alt="Wu Wei on Table Bay, seen through the brush-ring logo">
+      <img class="ring" src="images/ring-photo.png" alt="The Wu Wei brush-ring logo, with the boat on Table Bay inside the stroke" width="600" height="600">
       <h1>Wu Wei<small>Ocean Experiences</small></h1>
       <span class="rule"></span>
       <div class="script">More than a day at sea</div>
@@ -51,6 +53,7 @@
       <a class="cta ghost" href="https://wa.me/27832798400?text=Hi%20Bernado%2C%20I%27d%20like%20to%20ask%20about%20a%20charter" target="_blank" rel="noopener">Ask on WhatsApp</a>
     </div>
   </div>
+  <button class="vbtn bandbtn" type="button" aria-label="Pause the moving water"></button>
 </header>
 
 <section class="intro">
@@ -66,21 +69,28 @@
   </div>
 </section>
 
+<section class="life">
+  <div class="wrap">
+    <blockquote>You can't add more days to your life, but you can add more life to your days.</blockquote>
+    <figure class="reel clip"><video data-auto src="media/reel.mp4" poster="images/reel-poster.webp" muted loop playsinline preload="none" aria-label="Moments from days out on Wu Wei: the marina, the bow, the open bay and Lion's Head"></video><button class="vbtn" type="button" aria-label="Pause video"></button></figure>
+  </div>
+</section>
+
 <section class="trips" id="trips">
   <div class="wrap">
     <h2>Days out</h2>
-    <p>Every charter is private. Three ways people usually spend them, and you can shape yours.</p>
+    <p>Every charter is private. Four ways people usually spend them, and you can shape yours.</p>
     <div class="trip-grid">
       <article class="trip">
-        <figure><img src="images/jump-clifton.webp" alt="Five guests jumping hand in hand off the back of Wu Wei at Clifton" loading="lazy"></figure>
+        <figure><img src="images/clifton-beach.webp" alt="Clifton beach from the water: white sand, palm trees and the green hillside above" width="996" height="664" loading="lazy"></figure>
         <h3>Clifton experience</h3>
-        <div class="time">6 hours</div>
+        <div class="time">5 hours</div>
         <p>Out past Granger Bay, round to the Clifton beaches. Drop anchor in the clear water, swim, float, lie in the sun. The classic.</p>
         <a class="more" href="clifton-boat-trip.html">More about this trip →</a>
         <div class="price"><span>R25,000 for the boat</span><a href="#book">Ask for a date</a></div>
       </article>
       <article class="trip">
-        <figure><img src="images/sunset-camps-bay.webp" alt="The sun setting into the Atlantic off Camps Bay, Twelve Apostles in silhouette" loading="lazy"></figure>
+        <figure><img src="images/sunset-bow.webp" alt="The bow of Wu Wei heading into a pink and orange sunset on the bay" width="1200" height="900" loading="lazy"></figure>
         <h3>Sundowner cruise</h3>
         <div class="time">2 hours, late afternoon</div>
         <p>In the bay, or around to Sea Point and back, as the mountain turns gold. Drinks and snacks included.</p>
@@ -88,7 +98,14 @@
         <div class="price"><span>R7,000 for the boat</span><a href="#book">Ask for a date</a></div>
       </article>
       <article class="trip">
-        <figure><img src="images/anchor-clifton.webp" alt="Wu Wei at anchor off Clifton with a full group on deck" loading="lazy"></figure>
+        <figure class="clip"><video data-auto src="media/dolphins.mp4" poster="images/dolphins-poster.webp" muted loop playsinline preload="none" aria-label="Dolphins swimming beside Wu Wei"></video><button class="vbtn" type="button" aria-label="Pause video"></button></figure>
+        <h3>Breakfast on board</h3>
+        <div class="time">3 hours, morning</div>
+        <p>A morning on the water with a beautifully served breakfast, in search of dolphins and seals, or simply time together.</p>
+        <div class="price"><span>Price on request</span><a href="#book">Ask for a quote</a></div>
+      </article>
+      <article class="trip">
+        <figure><img src="images/boat-cockpit.webp" alt="Wu Wei at her berth: the open cockpit, cream seats and her name along the hull" width="739" height="493" loading="lazy"></figure>
         <h3>Full day, your way</h3>
         <div class="time">Up to 8 hours</div>
         <p>Birthdays, team days, visitors you want to show off to. Anchor where you like, swim when you like, and we'll bring you home when you're ready.</p>
@@ -96,13 +113,20 @@
         <div class="price"><span>Private charter</span><a href="#book">Ask for a quote</a></div>
       </article>
     </div>
-    <p class="note">The sundowner is R7,000 for two hours and the Clifton trip is R25,000 for six. Each extra hour is R5,000. Full days are quoted for your group. Skipper, fuel, food and standard drinks included. Full payment confirms your date.</p>
+    <p class="note">The sundowner is R7,000 for two hours and the Clifton trip is R25,000 for five. Each extra hour is R5,000. Breakfast cruises and full days are quoted for your group. Skipper, fuel, food and standard drinks included. Full payment confirms your date.</p>
+    <div class="extra">
+      <img src="images/caviar-bubbly.webp" alt="Bubbly on ice with caviar and smoked salmon bites, served on board" width="800" height="994" loading="lazy">
+      <div>
+        <h3>Caviar and bubbly</h3>
+        <p>Offered on every trip and served on board. Mention it when you enquire and it will be on ice when you step aboard.</p>
+      </div>
+    </div>
   </div>
 </section>
 
 <section class="boat" id="boat">
   <div class="wrap">
-    <img src="images/dive-clifton.webp" alt="Four guests diving off Wu Wei at Clifton with Lion's Head behind" loading="lazy">
+    <img src="images/boat-marina.webp" alt="Wu Wei at her berth, her name in white script along the dark blue hull" width="1400" height="1050" loading="lazy">
     <div>
       <h2>Wu Wei</h2>
       <p>A sports cruiser with a wide sun pad up front, a shaded cockpit, a swim platform at the back and a cabin below for changing or hiding from the wind. Big enough to spread out, small enough to anchor in close.</p>
@@ -153,6 +177,7 @@
             <option value="">Choose one</option>
             <option>Clifton experience</option>
             <option>Sundowner cruise</option>
+            <option>Breakfast on board</option>
             <option>Full day</option>
             <option>Not sure yet</option>
           </select>
@@ -209,7 +234,7 @@
 
 <section class="skipper">
   <div class="wrap">
-    <div class="portrait has-photo"><img src="images/bernado.webp" alt="Bernado, skipper of Wu Wei, smiling at the marina" width="575" height="719" loading="lazy"></div>
+    <div class="portrait has-photo"><img src="images/skipper-helm.webp" alt="Bernado, skipper of Wu Wei, at the helm" width="720" height="900" loading="lazy"></div>
     <div>
       <h2>Your skipper</h2>
       <blockquote>“The best days are the ones where nobody looks at the time.”</blockquote>
@@ -221,12 +246,13 @@
 <section class="reviews">
   <div class="wrap">
     <h2>From the deck</h2>
-    <p>Your first guest reviews will sit here, pulled from Google once they're in.</p>
+    <p class="score"><b>5.0</b> out of 5 on Google, from 15 reviews.</p>
     <div class="grid">
-      <figure><b>Review one</b>A few lines from a guest, with their first name and the month.</figure>
-      <figure><b>Review two</b>A few lines from a guest, with their first name and the month.</figure>
-      <figure><b>Review three</b>A few lines from a guest, with their first name and the month.</figure>
+      <figure><blockquote>“What an amazing day out on the ocean. Perfect way to relax and unwind.”</blockquote><figcaption>Mandy, on Google</figcaption></figure>
+      <figure><blockquote>“The captain is an absolute legend and everything on the boat was top notch!”</blockquote><figcaption>Hayden, on Google</figcaption></figure>
+      <figure><blockquote>“The Wu Wei team made the day so special! From thrilling tube rides to breathtaking sunsets.”</blockquote><figcaption>Nicolle, on Google</figcaption></figure>
     </div>
+    <p class="more"><a href="https://www.google.com/maps/search/?api=1&amp;query=Wu+Wei+Ocean+Experiences&amp;query_place_id=ChIJPYS0JX1nzB0R-NOs1FRR1E8" target="_blank" rel="noopener">Read all the reviews on Google →</a></p>
   </div>
 </section>
 
@@ -274,6 +300,30 @@
       '\nName: '+f.get('name')+'\nWhatsApp: '+f.get('phone')+(f.get('notes')?'\nNotes: '+f.get('notes'):'');
     window.open('https://wa.me/27832798400?text='+encodeURIComponent(msg),'_blank');
   });
+})();
+</script>
+<script>
+// the strip of moving water at the top fades in once it can play; every clip plays only while it is on screen
+(function(){
+  var band=document.querySelector('.band');
+  if(band){var bv=band.querySelector('video'),show=function(){band.classList.add('in')};
+    if(bv.readyState>=2){show()}else{bv.addEventListener('loadeddata',show);setTimeout(show,1500)}}
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var vids=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  vids.forEach(function(v){
+    var b=v.parentNode.querySelector('.vbtn')||(v.closest('.hero')&&document.querySelector('.bandbtn'));
+    function sync(){if(b){b.setAttribute('aria-label',v.paused?'Play video':'Pause video');b.classList.toggle('paused',v.paused)}}
+    function toggle(){if(v.paused){v.dataset.off='';var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.dataset.off='1';v.pause()}}
+    v.addEventListener('play',sync);v.addEventListener('pause',sync);
+    if(b)b.addEventListener('click',toggle);
+    sync();
+  });
+  if(!still&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+      if(e.isIntersecting){if(v.dataset.off!=='1'){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{v.pause()}
+    })},{threshold:.5});
+    vids.forEach(function(v){io.observe(v)});
+  }
 })();
 </script>
 </body>
