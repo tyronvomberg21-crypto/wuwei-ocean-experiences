@@ -60,13 +60,17 @@ nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
 .cta.ghost{background:transparent;color:var(--sea-deep);border:1px solid var(--sea-deep)}
 .cta.ghost:hover{background:var(--mist)}
 
-/* intro */
+/* intro: what the name means, with the reel beside it */
 .intro{padding-top:clamp(56px,8vw,96px)}
-.intro .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,96px);align-items:start}
-.intro h2{font-size:clamp(30px,3.6vw,44px)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(36px,8vw,120px);align-items:center}
+.intro .words{max-width:540px}
 .intro .zh{font-family:var(--display);font-size:clamp(60px,8vw,96px);line-height:1;color:var(--tide);font-weight:300}
+.intro h2{font-size:clamp(30px,3.6vw,44px);margin:6px 0 22px}
 .intro p+p{margin-top:1em}
-@media (max-width:760px){.intro .wrap{grid-template-columns:1fr}}
+.intro blockquote{font-family:var(--display);font-size:clamp(24px,2.7vw,33px);font-weight:300;line-height:1.24;color:var(--sea);margin-top:34px;padding-top:24px;border-top:2px solid var(--gold);max-width:21ch}
+.reel{width:clamp(240px,25vw,330px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:var(--mist);box-shadow:0 30px 60px rgba(8,35,48,.2)}
+.reel video{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.intro .wrap{grid-template-columns:1fr}.reel{width:min(74vw,320px);margin:6px auto 0}}
 
 /* trips */
 .trips{background:#fff}
@@ -199,23 +203,6 @@ footer h4{font-family:var(--display);font-weight:400;font-size:22px;margin-botto
 .vbtn::before{content:"";width:12px;height:14px;border-left:4px solid #fff;border-right:4px solid #fff}
 .vbtn.paused::before{width:0;height:0;border-left:12px solid #fff;border-right:0;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
 .vbtn:hover{background:rgba(8,35,48,.85)}
-
-/* the reel: the clip in a tall frame, with a soft moving backdrop made from the same footage */
-.life{position:relative;overflow:hidden;background:var(--sea-deep);color:#fff;padding:clamp(60px,8vw,104px) 0}
-.life::before{content:"";position:absolute;inset:-12%;background:url(images/reel-poster.webp) center/cover;filter:blur(34px) brightness(.42) saturate(1.15);z-index:0}
-.life-bg{position:absolute;top:-10%;left:-10%;width:120%;height:120%;max-width:none;object-fit:cover;filter:blur(38px) brightness(.46) saturate(1.2);z-index:0;pointer-events:none}
-.life::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,35,48,.72) 0,rgba(8,35,48,.3) 55%,rgba(8,35,48,.12) 100%)}
-.life .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:clamp(32px,7vw,110px);align-items:center}
-.life blockquote{font-family:var(--display);font-size:clamp(34px,4.9vw,68px);font-weight:300;line-height:1.1;letter-spacing:-.01em;max-width:13.5ch}
-.reel{width:clamp(250px,26vw,360px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#06202b;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.14)}
-.reel video{display:block;width:100%;height:100%;object-fit:cover}
-@media (max-width:760px){
-  .life-bg{display:none}
-  .life::after{background:rgba(8,35,48,.38)}
-  .life .wrap{grid-template-columns:1fr;justify-items:center;text-align:center;gap:34px}
-  .life blockquote{max-width:15ch}
-  .reel{width:min(78vw,340px)}
-}
 
 /* caviar and bubbly: a feature of its own under the days out */
 .extra{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5.5vw,84px);align-items:center;margin-top:clamp(48px,7vw,88px);padding-top:clamp(40px,6vw,72px);border-top:1px solid var(--mist)}

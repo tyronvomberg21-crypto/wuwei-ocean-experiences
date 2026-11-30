@@ -58,21 +58,13 @@
 
 <section class="intro">
   <div class="wrap">
-    <div>
+    <div class="words">
       <div class="zh" lang="zh">無為</div>
       <h2>Wu wei means effortless action.</h2>
-    </div>
-    <div>
       <p>It's an old Taoist idea: don't force the day, let it unfold. That's the whole plan on board. We handle the boat, the route and the timing. You decide whether the next hour is a swim, a nap on the bow or another round of drinks while the sun drops behind the Twelve Apostles.</p>
       <p>Skippered by Bernado, who's at home on this water and will happily tell you the story behind the name.</p>
+      <blockquote>You can't add more days to your life, but you can add more life to your days.</blockquote>
     </div>
-  </div>
-</section>
-
-<section class="life">
-  <video class="life-bg" src="media/reel.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-  <div class="wrap">
-    <blockquote>You can't add more days to your life, but you can add more life to your days.</blockquote>
     <figure class="reel clip"><video data-auto src="media/reel.mp4" poster="images/reel-poster.webp" muted loop playsinline preload="none" aria-label="Moments from days out on Wu Wei: the marina, the bow, the open bay and Lion's Head"></video><button class="vbtn" type="button" aria-label="Pause video"></button></figure>
   </div>
 </section>
@@ -319,11 +311,6 @@
     if(b)b.addEventListener('click',toggle);
     sync();
   });
-  var reel=document.querySelector('.reel video'),bg=document.querySelector('.life-bg');
-  if(reel&&bg){var on=function(){return getComputedStyle(bg).display!=='none'};
-    reel.addEventListener('play',function(){if(on()){try{bg.currentTime=reel.currentTime}catch(e){}var p=bg.play();if(p&&p.catch)p.catch(function(){})}});
-    reel.addEventListener('pause',function(){bg.pause()});
-    reel.addEventListener('timeupdate',function(){if(on()&&!bg.paused&&Math.abs(bg.currentTime-reel.currentTime)>.35){try{bg.currentTime=reel.currentTime}catch(e){}}});}
   if(!still&&'IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
       if(e.isIntersecting){if(v.dataset.off!=='1'){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{v.pause()}
