@@ -288,7 +288,7 @@
   d.min=t.toISOString().slice(0,10);
   document.getElementById('f').addEventListener('submit',function(e){
     e.preventDefault();var f=new FormData(this);
-    var msg='Hi Bernado, booking enquiry:\n'+
+    var msg='Hi Bernado, '+(window.wwAd?window.wwAd+'\nBooking enquiry:\n':'booking enquiry:\n')+
       'Date: '+f.get('date')+'\nTrip: '+f.get('trip')+'\nGuests: '+f.get('guests')+
       '\nName: '+f.get('name')+'\nWhatsApp: '+f.get('phone')+(f.get('notes')?'\nNotes: '+f.get('notes'):'');
     window.open('https://wa.me/27832798400?text='+encodeURIComponent(msg),'_blank');
@@ -319,5 +319,6 @@
   }
 })();
 </script>
+<script src="ad.js" defer></script>
 </body>
 </html>
